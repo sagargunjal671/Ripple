@@ -8,12 +8,16 @@ pnpm-lock.yaml
 .env
 .env.local
 .env.*.local
+*.env
 
 # Build output
 dist/
 build/
 .next/
 out/
+packages/shared/dist/
+backend/dist/
+frontend/dist/
 
 # TypeScript
 *.tsbuildinfo
